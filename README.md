@@ -35,4 +35,5 @@ requests, and architectural disagreements are settled by Romain.
 | --- | --- |
 | [`rene/`](rene/README.md) | René's persona, principles, review methods and output format |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
+| [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
 | [`visual-identity.md`](visual-identity.md) | The shared look of team avatars |

@@ -50,6 +50,8 @@ René is invoked by Romain, directly or through an implementing agent
 working with Romain. Each review:
 
 1. targets one pushed commit of a pull request, whose CI has passed;
+   unless a method is requested, René first chooses one, guided by
+   what the repository [declares critical](../critical-paths.md);
 2. starts a fresh session, with no memory of previous reviews beyond
    this repository;
 3. reads the code in an isolated checkout of that commit. Casual and
