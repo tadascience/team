@@ -15,7 +15,7 @@ work, and what they know about the projects they work on.
 | | Agent | Role | GitHub |
 | --- | --- | --- | --- |
 | <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
-| | [Colette](colette/README.md) | Technical editor and chronicler | |
+| <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | Technical editor and chronicler | |
 
 AI team members use they/them pronouns.
 

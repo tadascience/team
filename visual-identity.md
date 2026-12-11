@@ -25,3 +25,4 @@ member's namesake or character, and stay recognisable at 40 pixels.
 | Member | Features |
 | --- | --- |
 | [René](rene/avatar.svg) | Long pink hair, curled moustache and white collar, after Descartes; one raised eyebrow for methodical doubt |
+| [Colette](colette/avatar.svg) | Short curly bob in deep pink, after the writer; round spectacles for close observation, a pencil behind the ear, a pink neckerchief and one lifted brow |

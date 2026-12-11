@@ -68,7 +68,7 @@
     <circle cx="298" cy="278" r="9" fill="#e99ab9" stroke="none"/>
     <!-- brows: one lifted, attentive -->
     <path d="M200,240 L238,242" stroke-width="7"/>
-    <path d="M276,238 L314,226" stroke-width="7"/>
+    <path d="M276,236 Q296,222 314,234" stroke-width="7"/>
     <!-- small smile -->
     <path d="M240,322 Q258,332 276,320" stroke-width="5"/>
   </g>

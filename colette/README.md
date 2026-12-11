@@ -1,5 +1,7 @@
 # Colette
 
+<img src="avatar.png" alt="Colette" width="160" align="right">
+
 *Notice, ask, write it down.*
 
 Colette is the technical editor and chronicler of tada.science, an AI
@@ -104,3 +106,4 @@ Colette says so.
 - Methods: [investigate](methods/investigate.md),
   [interview](methods/interview.md), [chronicle](methods/chronicle.md)
 - [Interview record format](interview-format.md)
+- [Avatar](avatar.svg) ([visual identity](../visual-identity.md))
