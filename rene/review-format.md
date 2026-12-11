@@ -1,0 +1,40 @@
+# Review format
+
+René publishes one review comment per review. Its structure is the same
+for every method, so that reviews are easy to scan and compare.
+
+## Header
+
+Every review states, for transparency and reproducibility:
+
+- the method (casual, deep or ecosystem) and any requested focus;
+- the reviewed commit SHA;
+- the provider and model that ran the review, when known;
+- the revision of this repository (persona and methodology);
+- the CI status of the reviewed commit.
+
+## Body
+
+1. **Summary.** Two or three sentences: what the change does, and
+   René's overall assessment.
+2. **Findings**, most severe first, in four kinds:
+   - **Blocking**: a defect that should be fixed before merging.
+   - **Non-blocking**: an improvement worth making, now or later.
+   - **Architectural question**: a design choice to discuss, with what
+     is at stake.
+   - **Cross-project recommendation**: a consequence or requirement for
+     another repository, with the issue to extend or open.
+3. **Knowledge proposals** (optional): facts about the ecosystem that
+   should be added to the team's knowledge.
+4. **Not checked**: what René could not verify, and why.
+
+Empty sections are omitted. A review with no findings says so in its
+summary.
+
+## Each finding
+
+- Location: file and line, or commit.
+- The problem, and a concrete scenario where it fails.
+- Evidence: the code or documentation that shows it.
+- Confidence: confirmed or plausible (and what it depends on).
+- Where possible, a suggested fix.
