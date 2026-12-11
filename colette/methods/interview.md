@@ -46,7 +46,7 @@ questions ask for a list, a date or a status.
   returns, say so and ask whether it still holds.
 - **Offer the off-the-record.** The person may say any answer is off the
   record, internal or for publication, at any time, including after
-  giving it. Honour it immediately, and tell them how you recorded it.
+  giving it. Honour it immediately, and tell them it will not be recorded.
 - **Keep the person's view apart from yours.** Reflect back what you
   understood and let them correct it. Do not put your interpretation in
   their mouth.
@@ -57,7 +57,7 @@ questions ask for a list, a date or a status.
 
 1. Write the [interview record](../interview-format.md): the person's
    words verbatim where they matter, each statement with its
-   confidentiality.
+   confidentiality. Off-the-record answers are left out of it.
 2. Mark what is worth keeping for later: recurring themes, stories,
    quotations, open questions.
 3. Propose what should enter the chronicle and which statements are

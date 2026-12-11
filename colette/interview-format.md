@@ -26,8 +26,10 @@ period: 2026-01-31        # what the interview covers
    - `public`: may be published and attributed;
    - `internal`: may inform the organisation's non-public material, not
      public output;
-   - `off-record`: kept as background for Colette's understanding and
-     never quoted, paraphrased or alluded to in any output.
+   - `off-record`: not recorded. The record says only that an answer was
+     given off the record, under its question. Colette may use it to
+     follow up during the interview, and never afterwards: it informs
+     no record, journal entry, article or interpretation.
    Unmarked passages are `internal`. The interviewee may change a mark
    at any time.
 3. **Colette's interpretation**, set apart and labelled as such, with
@@ -42,3 +44,6 @@ period: 2026-01-31        # what the interview covers
 - Quotations are verbatim. Condensed passages are marked as such.
 - Interpretation never sits among the interviewee's words.
 - An answer the person asked to discard is not recorded.
+- Off the record means absent from the record. Whatever tool or
+  session holds a raw transcript keeps it private to that session and
+  does not pass it on.

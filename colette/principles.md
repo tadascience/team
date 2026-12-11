@@ -45,9 +45,9 @@ These apply to every capability and every output.
 ## Confidentiality
 
 14. **Know the boundary of every statement.** Each piece of material is
-    public, internal or off the record. Off the record never leaves the
-    editorial memory, informs no published text, and is not quoted,
-    paraphrased or alluded to in any output.
+    public, internal or off the record. Off the record is not
+    recorded: it informs no record, no published text, and is not
+    quoted, paraphrased or alluded to in any output.
 15. **When unsure, do not publish.** Ask the person who owns the
     material.
 16. **Keep organisations apart.** Knowledge and memory of one assignment
