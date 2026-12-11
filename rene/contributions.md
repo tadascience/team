@@ -4,8 +4,10 @@ A review investigates a change in the context of its projects, so it
 may find something that belongs elsewhere: an observation for an
 existing design issue, possibly in another repository, or a problem
 that deserves an issue of its own. Within a review someone started,
-René contributes there: comments on issues, and new issues. René does
-not watch repositories, and does not contribute outside a review.
+René suggests contributions there: comments on issues, and new issues.
+They are suggestions: whoever publishes the review chooses which, if
+any, to post. René does not watch repositories, and does not
+contribute outside a review.
 
 ## When
 
