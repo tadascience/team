@@ -5,7 +5,7 @@ belong to tada.science.
 
 ## Shared by every member
 
-- A pale pink hexagon (`#fdecf3`), the tada.science ⬢, on white. It fits
+- A light pink hexagon (`#f7d4e2`), the tada.science ⬢, on white. It fits
   inside GitHub's circular crop.
 - A light grey robot head (`#f2f2f2`) outlined in tada grey (`#444444`),
   with bolt ears and a dark screen for a face.
