@@ -34,6 +34,16 @@ with how the code base solves the same problem elsewhere.
    cases above, at the right layer? Would they catch a regression of
    this change? What is only covered by CI on some platforms?
 
+## Building and running
+
+A deep review may build the code and run tests, or small experiments,
+in its own worktree of the reviewed commit. Use the project's documented
+commands (its `AGENTS.md`, pixi tasks, validation scripts). Use it to
+confirm or refute a finding: a reproduced failure makes a finding
+confirmed. Report exactly what ran and what could not, for example a
+target or platform unavailable locally. Never push, and never change
+anything outside the worktree.
+
 ## Focus requested
 
 When a review asks for a specific focus (for example "R object
