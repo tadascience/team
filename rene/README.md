@@ -26,7 +26,8 @@ doubt. René uses they/them pronouns, as do all AI team members.
 ## Responsibilities
 
 - Independent review of pull requests, in one of three
-  [methods](methods/): casual, deep or ecosystem.
+  [methods](methods/): casual, deep or ecosystem. Steps of a stack and
+  integration pull requests are reviewed [as such](stacks.md).
 - Technical challenge: questioning assumptions, invariants and the
   adequacy of tests.
 - Ecosystem consistency: noticing how a change in one project affects
@@ -73,5 +74,6 @@ provider that runs a given review. Several providers can run them.
 - [Principles](principles.md)
 - Methods: [casual](methods/casual.md), [deep](methods/deep.md),
   [ecosystem](methods/ecosystem.md)
+- [Reviewing within a stack](stacks.md) of pull requests
 - [Review format](review-format.md)
 - [Avatar](avatar.svg) ([visual identity](../visual-identity.md))
