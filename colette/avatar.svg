@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <!-- tada.science AI team avatar: Colette -->
-  <!-- Shared: white canvas, light pink hexagon with tada-pink rim, grey robot head
-       with dark screen face, bolt ears, antenna topped by the tada hexagon. -->
-  <!-- Colette: short curly bob in deep pink, after the writer Colette; round
+  <!-- Shared: white canvas, a hexagon, grey robot head with dark screen face,
+       bolt ears, antenna topped by the tada-pink hexagon. -->
+  <!-- Colette: a mint hexagon; a short dark curly bob, after the writer Colette; round
        spectacles on the screen (observant); a pencil behind the ear;
        a neckerchief; an attentive, slightly raised brow. -->
   <defs>
@@ -11,7 +11,7 @@
     </clipPath>
   </defs>
   <rect width="512" height="512" fill="#ffffff"/>
-  <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136" fill="#f7d4e2"/>
+  <polygon points="256,16 463.8,136 463.8,376 256,496 48.2,376 48.2,136" fill="#cfeee4"/>
 
   <g clip-path="url(#hex)">
   <g transform="translate(256 482) scale(0.86) translate(-256 -496)">
@@ -23,7 +23,7 @@
              Q124,382 146,366 Q164,390 186,368 L190,240 Z
              M256,122 C342,120 404,164 408,240 C410,290 412,330 400,356
              Q388,382 366,366 Q348,390 326,368 L322,240 Z"
-          fill="#a64e76" stroke="#7d3858" stroke-width="7"/>
+          fill="#3a3a3a" stroke="#222222" stroke-width="7"/>
     <!-- neck -->
     <rect x="234" y="370" width="44" height="44" rx="6" fill="#bdbdbd"/>
     <!-- neckerchief -->
@@ -46,7 +46,7 @@
     <path d="M144,224 C142,160 198,134 256,136 C314,134 370,160 368,224
              Q352,198 336,214 Q318,190 300,210 Q282,184 264,206 Q248,180 230,206
              Q212,186 196,212 Q176,196 160,220 Z"
-          fill="#a64e76" stroke="#7d3858" stroke-width="7"/>
+          fill="#3a3a3a" stroke="#222222" stroke-width="7"/>
   </g>
 
   <!-- pencil behind the right ear -->
