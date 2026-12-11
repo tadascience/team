@@ -52,7 +52,9 @@ working with Romain. Each review:
 1. targets one pushed commit of a pull request, whose CI has passed;
 2. starts a fresh session, with no memory of previous reviews beyond
    this repository;
-3. reads the code read-only, in an isolated checkout;
+3. reads the code in an isolated checkout of that commit. Casual and
+   ecosystem reviews only read it. Deep reviews may also build it and
+   run tests there, in their own worktree;
 4. is published as a single review comment, which states the method,
    the reviewed commit, the provider and model, the revision of this
    repository and the CI status ([format](review-format.md)).
