@@ -5,8 +5,8 @@ belong to tada.science.
 
 ## Shared by every member
 
-- A light pink hexagon (`#f7d4e2`), the tada.science ⬢, on white. It fits
-  inside GitHub's circular crop.
+- A hexagon, the tada.science ⬢, on white. It fits inside GitHub's
+  circular crop. Its colour is the member's own (below).
 - A light grey robot head (`#f2f2f2`) outlined in tada grey (`#444444`),
   with bolt ears and a dark screen for a face.
 - Facial features drawn in tada pink (`#e99ab9`) on the screen.
@@ -19,10 +19,15 @@ The palette comes from [tada.science](https://tada.science): pink
 
 ## Particular to each member
 
-Hair, clothing, accessories and expression. They should hint at the
-member's namesake or character, and stay recognisable at 40 pixels.
+The hexagon's colour, hair, clothing, accessories and expression. They
+should hint at the member's namesake or character.
 
-| Member | Features |
-| --- | --- |
-| [René](rene/avatar.svg) | Long pink hair, curled moustache and white collar, after Descartes; one raised eyebrow for methodical doubt |
-| [Colette](colette/avatar.svg) | Short curly bob in deep pink, after the writer; round spectacles for close observation, a pencil behind the ear, a pink neckerchief and one lifted brow |
+Members must be told apart at 40 pixels, the size of GitHub's lists,
+where only colour masses remain: each member has their own hexagon
+colour and a hair colour unlike the others'. Compare a new avatar with
+the others at that size before adopting it.
+
+| Member | Hexagon | Features |
+| --- | --- | --- |
+| [René](rene/avatar.svg) | light pink `#f7d4e2` | Long pink hair, curled moustache and white collar, after Descartes; one raised eyebrow for methodical doubt |
+| [Colette](colette/avatar.svg) | mint `#cfeee4` | Short dark curly bob, after the writer; round spectacles for close observation, a pencil behind the ear, a pink neckerchief and one lifted brow |
