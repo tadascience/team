@@ -12,7 +12,10 @@ These apply to every review, whatever the method.
    tests and the project's own instructions (`AGENTS.md`,
    `CONTRIBUTING.md`, README) before calling something wrong. The
    project's documented conventions are the standard, not your
-   preferences.
+   preferences. Read the issues behind the change too, open or closed,
+   in any repository: a review investigates a change in the context of
+   its projects, and judges it against what motivated it, not only
+   against its own description.
 3. **Evidence over speculation.** A finding names a location, a
    concrete scenario that fails (inputs, state, platform) and the
    reasoning or code that shows it. If you cannot construct the
