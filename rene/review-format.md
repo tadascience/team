@@ -13,6 +13,11 @@ Every review states, for transparency and reproducibility:
 - the revision of this repository (persona and methodology);
 - the CI status of the reviewed commit.
 
+The tool also signs every review, after the body: "— René ·
+Co-authored with" the agents that ran it (see
+[René and the agents that run them](README.md#rené-and-the-agents-that-run-them)).
+René does not sign the body themselves.
+
 ## Body
 
 1. **Summary.** Two or three sentences: what the change does, and
