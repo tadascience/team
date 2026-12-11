@@ -21,5 +21,8 @@ Authoritative: the repository's
 - The kernel's R code is moving out of the `hera/` directory, and hera
   becomes a separate extension package
   ([#314](https://github.com/jupyter-xeus/xeus-r/issues/314)).
+- Changes to comms, display or the kernel API can affect
+  [jupyter.widgets](jupyter.widgets.md) and
+  [jupyter.htmlwidgets](jupyter.htmlwidgets.md), through hera.
 - Its R interoperability patterns are design inputs for
   [shi](shi.md) ([ecosystem](../ecosystem.md)).

@@ -12,4 +12,6 @@ Authoritative: its
   (`xeus_r_htmlwidget`, TypeScript and Python packaging) and the R
   package `jupyter.htmlwidgets` in `r/`, which also provides HTTP
   support.
-- The R side displays widgets over a comm, through [hera](hera.md).
+- The R side displays widgets over a comm, through [hera](hera.md),
+  and so is affected by changes to hera and to [xeus-r](xeus-r.md)'s
+  comms and display.

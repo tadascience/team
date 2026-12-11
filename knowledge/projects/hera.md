@@ -16,4 +16,5 @@ Authoritative: its [README](https://github.com/tadascience/hera#readme).
 - It moved out of xeus-r
   ([jupyter-xeus/xeus-r#314](https://github.com/jupyter-xeus/xeus-r/issues/314)).
 - Its display and comm API is used by [jupyter.widgets](jupyter.widgets.md)
-  and [jupyter.htmlwidgets](jupyter.htmlwidgets.md).
+  and [jupyter.htmlwidgets](jupyter.htmlwidgets.md). Any change to it,
+  or to its behaviour, must be checked against their uses.

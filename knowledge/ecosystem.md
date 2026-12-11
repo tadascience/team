@@ -39,6 +39,12 @@ jupyter.widgets    jupyter.htmlwidgets    │  same headers
   display and comm API (`display_data()`, `register_comm_target()`,
   `new_comm()`, `CommManager`, `mime_bundle()`). A change to that API is
   a change for them.
+- **xeus-r → widgets.** The widget packages also depend on the kernel
+  itself, through hera: how comms are opened, routed and closed, how
+  display data and updates reach the front end, and what the kernel
+  API offers. A change to xeus-r's comm, display or kernel API
+  behaviour can break them even when hera's R API is unchanged
+  (Romain, 2026-12-11).
 - **xeus-r ⇢ shi.** xeus-r and shi are developed in parallel. xeus-r's
   practical needs inform shi's design: each R interoperability pattern
   in xeus-r is a design input for a C++20 API in shi, recorded in the
@@ -78,8 +84,9 @@ jupyter.widgets    jupyter.htmlwidgets    │  same headers
 
 - A change to xeus-r's R interoperability: is there a shi requirement
   in it? Which issue?
-- A change to hera's exported API or to the kernel API: which consumers
-  are affected, and is the compatibility table still right?
+- A change to hera, or to xeus-r's comms, display or kernel API: how
+  does it affect jupyter.widgets and jupyter.htmlwidgets, and is hera's
+  compatibility table still right? Say so even in a casual review.
 - A change to shi's public headers: does tada.shi need a sync, and do
   both distributions keep identical include paths?
 - Tooling: the projects converge on pixi environments from conda-forge.

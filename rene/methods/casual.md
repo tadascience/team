@@ -24,6 +24,14 @@ base.
    `CONTRIBUTING.md` requires, for example regenerating documentation,
    or the validation to report.
 
+## Downstream projects
+
+When the change touches an API or behaviour that other projects rely
+on, name them in one line, even in a casual review. In particular,
+changes to hera or to xeus-r's comms, display or kernel API can affect
+the widget packages ([ecosystem](../../knowledge/ecosystem.md)).
+Suggest an ecosystem review when the impact needs investigating.
+
 ## Bar for a finding
 
 Report what you can show from the diff and its immediate context. If a

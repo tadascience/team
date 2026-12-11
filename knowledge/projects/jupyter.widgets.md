@@ -14,6 +14,7 @@ Authoritative: each repository's `AGENTS.md`.
 
 ## What a reviewer must know
 
-- Built on [hera](hera.md)'s comm and display API.
+- Built on [hera](hera.md)'s comm and display API, and so affected by
+  changes to hera and to [xeus-r](xeus-r.md)'s comms and display.
 - Controls are generated: review changes to the generator, not only
   the generated code.
