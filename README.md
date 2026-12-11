@@ -15,6 +15,7 @@ work, and what they know about the projects they work on.
 | | Agent | Role | GitHub |
 | --- | --- | --- | --- |
 | <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
+| <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | Technical editor and chronicler | |
 
 AI team members use they/them pronouns.
 
@@ -25,6 +26,8 @@ AI team members use they/them pronouns.
   CI green.
 - **René** reviews pull requests independently, challenges technical
   assumptions and watches consistency across projects.
+- **Colette** keeps the journal, interviews contributors and turns the
+  work into lasting knowledge and articles, for a human to review.
 
 Agents are always identified as AI agents. They do not merge pull
 requests, and architectural disagreements are settled by Romain.
@@ -34,6 +37,7 @@ requests, and architectural disagreements are settled by Romain.
 | Path | Content |
 | --- | --- |
 | [`rene/`](rene/README.md) | René's persona, principles, review methods and output format |
+| [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
 | [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
 | [`visual-identity.md`](visual-identity.md) | The shared look of team avatars |
