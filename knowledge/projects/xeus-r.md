@@ -13,8 +13,9 @@ Authoritative: the repository's
 - Two targets: native kernels (xeus-zmq) and WebAssembly kernels
   (xeus-lite, Emscripten). Changes preserve both unless scoped
   otherwise. WebAssembly steps the R REPL a line at a time.
-- C++17 with cpp11. R execution and exception boundaries live in
-  `src/xr_safe.hpp`.
+- C++17 with cpp11 today. It will eventually move from cpp11 to
+  [shi](shi.md) (Romain, 2026-12-11). R execution and exception
+  boundaries live in `src/xr_safe.hpp`.
 - Validation is `dev/validate.sh` (native and WebAssembly); it builds
   and installs the kernel before testing. Reports must state what ran.
 - The kernel's R code is moving out of the `hera/` directory, and hera
