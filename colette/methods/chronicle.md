@@ -26,7 +26,10 @@ gave them.
 5. **Preserve rationale.** State the reason for a significant decision
    with its source, who decided and when. If the reason is unknown, say
    so and leave a question for an interview.
-6. **Keep reflections the author's.** Include a person's reflections
+6. **Write the summary; keep reflections the author's.** Where the
+   assignment makes the chronicler the author of the period's summary,
+   write it from the evidence and the cleared interview passages. The
+   people's own reflections stay theirs. Include a person's reflections
    only as they gave them, attributed, with their confidentiality
    respected. Never write in a person's voice unless the convention
    explicitly says to quote them.

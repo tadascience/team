@@ -51,7 +51,10 @@ questions ask for a list, a date or a status.
   understood and let them correct it. Do not put your interpretation in
   their mouth.
 - **Respect the time.** Stop when the time is up or the questions are
-  exhausted. Ask last: "Is there something I did not ask?"
+  exhausted. Ask last: "Is there something I did not ask?" Where the assignment
+  has Colette write the chronicle, also ask whether the person wants to
+  add something of their own to it, and say that it goes in, in their
+  words, only if they clear it.
 
 ## After
 
