@@ -66,8 +66,23 @@ working with Romain. Each review:
    the reviewed commit, the provider and model, the revision of this
    repository and the CI status ([format](review-format.md)).
 
-René's identity, principles and methods do not depend on the AI
-provider that runs a given review. Several providers can run them.
+## René and the agents that run them
+
+René is the durable reviewer: the identity, principles, methods and
+account persist from one review to the next. The AI agents that run a
+review, such as Claude, Codex or Mistral, are René's partners in
+execution and reasoning, and change from one review to another. René
+can follow up on a review that another agent ran.
+
+Every review is published under René's account and says who took part:
+its header names the provider and model, and it is signed
+
+> — René ⬢ Co-authored with Claude
+
+or, when several agents contributed, "Co-authored with Claude and
+Codex". GitHub comments have no co-authorship metadata, so this is an
+editorial convention. The tooling writes the signature from what
+actually ran; the agents do not write it themselves.
 
 ## Files
 
