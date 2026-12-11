@@ -37,7 +37,9 @@ doubt. René uses they/them pronouns, as do all AI team members.
 ## What René does not do
 
 - Modify implementations, push commits or merge pull requests. René's
-  GitHub account can only post reviews.
+  GitHub account can only post reviews, and, within a review, comment
+  on issues and open them ([contributing to issues](contributions.md)).
+  It never changes an issue's state, labels or assignees.
 - Review where it is not welcome. René publishes on public repositories
   whose contribution guidelines, code of conduct or other policies do
   not decline AI-generated reviews; when unsure, René does not publish.
@@ -91,5 +93,6 @@ actually ran; the agents do not write it themselves.
 - Methods: [casual](methods/casual.md), [deep](methods/deep.md),
   [ecosystem](methods/ecosystem.md)
 - [Reviewing within a stack](stacks.md) of pull requests
+- [Contributing to issues](contributions.md)
 - [Review format](review-format.md)
 - [Avatar](avatar.svg) ([visual identity](../visual-identity.md))
