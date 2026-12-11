@@ -42,8 +42,8 @@ jupyter.widgets    jupyter.htmlwidgets    │  same headers
 - **xeus-r ⇢ shi.** xeus-r and shi are developed in parallel. xeus-r's
   practical needs inform shi's design: each R interoperability pattern
   in xeus-r is a design input for a C++20 API in shi, recorded in the
-  matching shi issue. xeus-r does not depend on shi, and stays on cpp11
-  and C++17.
+  matching shi issue. xeus-r does not depend on shi yet: it uses cpp11
+  and C++17 (Romain, 2026-12-11).
 - **shi → tada.shi.** tada.shi distributes shi's headers to R packages,
   synced from a recorded shi commit, with the same include paths.
   Header changes are made in shi.
