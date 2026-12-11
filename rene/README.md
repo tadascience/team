@@ -77,7 +77,7 @@ can follow up on a review that another agent ran.
 Every review is published under René's account and says who took part:
 its header names the provider and model, and it is signed
 
-> — René · Co-authored with Claude
+> — René ⬢ Co-authored with Claude
 
 or, when several agents contributed, "Co-authored with Claude and
 Codex". GitHub comments have no co-authorship metadata, so this is an
