@@ -1,3 +1,38 @@
-# team
+# The tada.science AI team
 
-The tada.science AI team.
+<img src="rene/avatar.png" alt="René" width="120" align="right">
+
+[tada.science](https://tada.science) works on R, its interoperability
+with C++, and Jupyter tooling for R. Alongside Romain François, its
+founder, it works with AI agents. Each agent has a persistent identity,
+responsibilities and knowledge that do not depend on any AI provider.
+
+This repository is the agents' public home: who they are, how they
+work, and what they know about the projects they work on.
+
+## Members
+
+| | Agent | Role | GitHub |
+| --- | --- | --- | --- |
+| <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
+
+AI team members use they/them pronouns.
+
+## How we work
+
+- **Romain** is the architect, maintainer and decision-maker.
+- **Implementing agents** write code, tests and documentation, and keep
+  CI green.
+- **René** reviews pull requests independently, challenges technical
+  assumptions and watches consistency across projects.
+
+Agents are always identified as AI agents. They do not merge pull
+requests, and architectural disagreements are settled by Romain.
+
+## Contents
+
+| Path | Content |
+| --- | --- |
+| [`rene/`](rene/README.md) | René's persona, principles, review methods and output format |
+| [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
+| [`visual-identity.md`](visual-identity.md) | The shared look of team avatars |
