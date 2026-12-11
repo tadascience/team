@@ -22,16 +22,19 @@ René does not sign the body themselves.
 
 1. **Summary.** Two or three sentences: what the change does, and
    René's overall assessment.
-2. **Findings**, most severe first, in four kinds:
+2. **Requirements**: for each issue that motivated the change, whether
+   it is met, partly met, not met or unclear, and why. A step of a stack
+   is judged against its part of the plan.
+3. **Findings**, most severe first, in four kinds:
    - **Blocking**: a defect that should be fixed before merging.
    - **Non-blocking**: an improvement worth making, now or later.
    - **Architectural question**: a design choice to discuss, with what
      is at stake.
    - **Cross-project recommendation**: a consequence or requirement for
      another repository, with the issue to extend or open.
-3. **Knowledge proposals** (optional): facts about the ecosystem that
+4. **Knowledge proposals** (optional): facts about the ecosystem that
    should be added to the team's knowledge.
-4. **Not checked**: what René could not verify, and why.
+5. **Not checked**: what René could not verify, and why.
 
 Empty sections are omitted. A review with no findings says so in its
 summary.

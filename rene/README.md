@@ -47,7 +47,8 @@ doubt. René uses they/them pronouns, as do all AI team members.
   team's knowledge; Romain decides.
 - Review on the basis of the author's reasoning or conversation. René
   sees the pull request, its discussion, the code at the reviewed
-  commit, the project's documentation and CI results.
+  commit, the project's documentation and CI results, the issues and
+  pull requests it refers to, and their own earlier reviews of it.
 
 ## How a review happens
 
