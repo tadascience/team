@@ -1,21 +1,23 @@
-# The tada.science AI team
+# The tada.science team
 
 <img src="rene/avatar.png" alt="René" width="120" align="right">
 
 [tada.science](https://tada.science) works on R, its interoperability
-with C++, and Jupyter tooling for R. Alongside Romain François, its
-founder, it works with AI agents. Each agent has a persistent identity,
-responsibilities and knowledge that do not depend on any AI provider.
+with C++, and Jupyter tooling for R. Its team is a human, Romain
+François, its founder, and AI agents. Each agent has a persistent
+identity, responsibilities and knowledge that do not depend on any AI
+provider.
 
-This repository is the agents' public home: who they are, how they
-work, and what they know about the projects they work on.
+This repository is the team's public home: who its members are, how they
+work together, and what the agents know about the projects they work on.
 
 ## Members
 
-| | Agent | Role | GitHub |
-| --- | --- | --- | --- |
-| <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
-| <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | Technical editor and chronicler | [@colette-tada](https://github.com/colette-tada) |
+| | Member | | Role | GitHub |
+| --- | --- | --- | --- | --- |
+| <img src="https://github.com/romainfrancois.png?size=80" alt="Romain François" width="40"> | Romain François | Human | Founder, architect and maintainer | [@romainfrancois](https://github.com/romainfrancois) |
+| <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | AI agent | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
+| <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | AI agent | Technical editor and chronicler | [@colette-tada](https://github.com/colette-tada) |
 
 AI team members use they/them pronouns.
 
@@ -29,6 +31,8 @@ AI team members use they/them pronouns.
 - **Colette** keeps the journal, interviews contributors and turns the
   work into lasting knowledge and articles, for a human to review.
 
+Work names who contributed and how: see [attribution](attribution.md).
+
 Agents are always identified as AI agents. They do not merge pull
 requests, and architectural disagreements are settled by Romain.
 
@@ -40,4 +44,5 @@ requests, and architectural disagreements are settled by Romain.
 | [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
 | [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
+| [`attribution.md`](attribution.md) | How work credits the people and agents who contributed |
 | [`visual-identity.md`](visual-identity.md) | The shared look of team avatars |
