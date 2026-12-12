@@ -13,6 +13,7 @@ Link a name to the profile in the [members table](README.md#members):
 | Romain François | `[Romain François](https://github.com/romainfrancois)` |
 | René | `[René](https://github.com/rene-tada)` |
 | Colette | `[Colette](https://github.com/colette-tada)` |
+| Marcel | `[Marcel](https://github.com/tadascience/team/tree/main/marcel)` |
 
 - Use only accounts listed there. A member without an account links to
   their page in this repository. Never guess an account name, and never
@@ -28,6 +29,7 @@ Link a name to the profile in the [members table](README.md#members):
 | Prepared a text that someone else made their own | Drafted with |
 | Changed someone else's text | Edited by |
 | Reviewed independently | Reviewed by |
+| Inspected a development environment | Environment inspected by |
 
 For example, "Written by [Romain François](https://github.com/romainfrancois),
 drafted with [Colette](https://github.com/colette-tada)" is Romain's
