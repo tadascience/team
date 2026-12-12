@@ -37,16 +37,37 @@ things to decide, not an inventory.
 4. **Look at the tools.** Several installations of the same one, and
    which comes first (`which -a`); environments that nothing uses any
    more; caches, with their size.
-5. **Find out what each candidate is.** For a branch or stash: what it
+5. **Check that the tools run**, not only that they are installed. An
+   upgrade can leave a tool in place and broken:
+   - each tool the projects call: `<tool> --version`. A tool that does
+     not start often names the library it misses;
+   - each compiler, on a one-line program that includes a standard
+     header, without writing a file:
+     `echo '#include <cstddef>' | clang++ -x c++ -fsyntax-only -`, and the
+     same with `<stdio.h>` for C.
+
+   For one that fails, look for the cause before recommending a
+   reinstallation.
+6. **Find out what each candidate is.** For a branch or stash: what it
    changes, whether that work was merged (a squashed or rebased branch
    does not look merged to Git), and who made it. For an environment:
    whether what would recreate it is complete.
-6. **Classify** each one ([principles](../principles.md), 5), with the
+7. **Classify** each one ([principles](../principles.md), 6), with the
    evidence.
-7. **Look for causes.** Several leftovers from the same source are one
+8. **Look for causes.** Several leftovers from the same source are one
    finding.
 
 ## Output
+
+A document for the person to open, read and act on: one HTML file made
+from the [template](../report-template.html), with a copy button for each
+command and a box to tick for each item done. It loads nothing from the
+network and runs no command. Write it where the assignment says, never in
+a repository, and give its path. It is the only thing an inspection
+writes.
+
+Escape what comes from the machine (`&`, `<`, `>`): branch names and stash
+messages are text, not HTML. Its sections:
 
 - **In short**: one or two sentences. Is the environment ready for work?
 - **In the way**: what blocks or misleads the work now.

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nothing is loaded from, or sent to, the network. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Marcel: {{date}}</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #333; --soft: #666; --line: #ddd; --code: #f6f1f4; --accent: #a64e76; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1f1d1e; --fg: #e8e4e6; --soft: #aaa; --line: #444; --code: #2c282a; --accent: #e99ab9; }
+  }
+  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; background: var(--bg); color: var(--fg); font: 1rem/1.5 system-ui, sans-serif; }
+  h1 { margin-bottom: 0; }
+  h2 { margin-top: 2.5rem; color: var(--accent); }
+  .soft { color: var(--soft); }
+  .item { display: grid; grid-template-columns: 1.5rem 1fr; gap: .25rem .5rem; padding: .9rem 0; border-top: 1px solid var(--line); }
+  .item input { width: 1.1rem; height: 1.1rem; margin: .2rem 0 0; accent-color: var(--accent); }
+  .item label { font-weight: 600; }
+  .item > div { grid-column: 2; min-width: 0; }
+  .item:has(input:checked) { opacity: .5; }
+  .item p { margin: .25rem 0; }
+  .command { display: flex; align-items: flex-start; gap: .5rem; margin: .4rem 0; }
+  .command pre { flex: 1; min-width: 0; margin: 0; padding: .5rem .7rem; background: var(--code); border-radius: .4rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+  code, pre { font: .88rem/1.45 ui-monospace, monospace; overflow-wrap: anywhere; }
+  button { font: inherit; font-size: .85rem; padding: .35rem .7rem; color: var(--accent); background: none; border: 1px solid var(--accent); border-radius: .4rem; cursor: pointer; }
+</style>
+
+<h1>Marcel's inspection</h1>
+<p class="soft">{{date and time}} · {{what was inspected}} · Marcel changed nothing. Run only what you agree with.</p>
+<p>{{In short: one or two sentences}}</p>
+
+<!-- One section per heading of the method, in its order. Leave out empty ones. -->
+<h2>{{In the way}}</h2>
+
+<!-- One of these per item. The id is unique and stays the same in later reports. -->
+<div class="item">
+  <input type="checkbox" id="{{id}}">
+  <label for="{{id}}">{{What to do}}</label>
+  <div>
+    <p>{{What it is, and the evidence}}</p>
+    <div class="command"><pre>{{the exact command}}</pre></div>
+    <p class="soft">Removes: {{what}}. Way back: {{how, or none}}.</p>
+  </div>
+</div>
+
+<!-- Causes and Not checked are plain lists. -->
+<h2>Not checked</h2>
+<ul><li>{{what, and why}}</li></ul>
+
+<script>
+  // Ticked items are remembered by this browser, for this report only.
+  const report = document.title;
+  for (const box of document.querySelectorAll(".item input")) {
+    const key = `${report}/${box.id}`;
+    try { box.checked = localStorage.getItem(key) === "done"; } catch {}
+    box.addEventListener("change", () => {
+      try { localStorage.setItem(key, box.checked ? "done" : ""); } catch {}
+    });
+  }
+  for (const command of document.querySelectorAll(".command")) {
+    const button = document.createElement("button");
+    button.textContent = "Copy";
+    button.addEventListener("click", async () => {
+      const pre = command.querySelector("pre");
+      try {
+        await navigator.clipboard.writeText(pre.textContent);
+        button.textContent = "Copied";
+      } catch {
+        getSelection().selectAllChildren(pre);
+        button.textContent = "Selected";
+      }
+      setTimeout(() => { button.textContent = "Copy"; }, 1500);
+    });
+    command.append(button);
+  }
+</script>
+</html>
