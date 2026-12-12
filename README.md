@@ -18,6 +18,7 @@ work together, and what the agents know about the projects they work on.
 | <img src="https://github.com/romainfrancois.png?size=80" alt="Romain François" width="40"> | Romain François | Human | Founder, architect and maintainer | [@romainfrancois](https://github.com/romainfrancois) |
 | <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | AI agent | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
 | <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | AI agent | Technical editor and chronicler | [@colette-tada](https://github.com/colette-tada) |
+| | [Marcel](marcel/README.md) | AI agent | Development environment housekeeping | |
 
 AI team members use they/them pronouns.
 
@@ -30,6 +31,8 @@ AI team members use they/them pronouns.
   assumptions and watches consistency across projects.
 - **Colette** keeps the journal, interviews contributors and turns the
   work into lasting knowledge and articles, for a human to review.
+- **Marcel** inspects the development environment and recommends what to
+  clean up. They change nothing themselves.
 
 Work names who contributed and how: see [attribution](attribution.md).
 
@@ -42,6 +45,7 @@ requests, and architectural disagreements are settled by Romain.
 | --- | --- |
 | [`rene/`](rene/README.md) | René's persona, principles, review methods and output format |
 | [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
+| [`marcel/`](marcel/README.md) | Marcel's persona, principles and inspection method |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
 | [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
 | [`attribution.md`](attribution.md) | How work credits the people and agents who contributed |
