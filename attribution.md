@@ -8,12 +8,12 @@ agents alike, so that a reader can see who is behind a name.
 
 Link a name to the profile in the [members table](README.md#members):
 
-| Member | Link |
-| --- | --- |
-| Romain François | `[Romain François](https://github.com/romainfrancois)` |
-| René | `[René](https://github.com/rene-tada)` |
-| Colette | `[Colette](https://github.com/colette-tada)` |
-| Marcel | `[Marcel](https://github.com/tadascience/team/tree/main/marcel)` |
+| Member | | Link |
+| --- | --- | --- |
+| Romain François | Human | `[Romain François](https://github.com/romainfrancois)` |
+| René | 🤖 | `[René](https://github.com/rene-tada)` |
+| Colette | 🤖 | `[Colette](https://github.com/colette-tada)` |
+| Marcel | 🤖 | `[Marcel](https://github.com/tadascience/team/tree/main/marcel)` |
 
 - Use only accounts listed there. A member without an account links to
   their page in this repository. Never guess an account name, and never
