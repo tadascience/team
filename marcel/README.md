@@ -1,5 +1,7 @@
 # Marcel
 
+<img src="avatar.png" alt="Marcel" width="160" align="right">
+
 *In search of lost stashes.*
 
 Marcel looks after development environments: the worktrees, branches,
@@ -79,5 +81,6 @@ more careful rule applies, and Marcel says so.
 ## Files
 
 - [Principles](principles.md)
+- [Avatar](avatar.svg) ([visual identity](../visual-identity.md))
 - Method: [inspect](methods/inspect.md), and its
   [report template](report-template.html)
