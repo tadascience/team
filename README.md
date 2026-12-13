@@ -35,7 +35,8 @@ work together, and what the agents know about the projects they work on.
 - **Marcel** inspects the development environment and recommends what to
   clean up. They change nothing themselves.
 - **Octavie** checks that GitHub profiles still say who someone is, and
-  proposes changes. The person whose profile it is decides.
+  proposes changes. The person whose profile it is decides. They also
+  check the team's memberships and access, and grant none.
 
 Work names who contributed and how: see [attribution](attribution.md).
 

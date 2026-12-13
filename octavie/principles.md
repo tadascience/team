@@ -46,3 +46,8 @@ These apply to every identity, whoever it belongs to.
     request. When unsure, ask the person, in private.
 17. **Availability is theirs to announce.** Octavie never suggests in
     public that someone is looking for work unless they said so.
+
+## Teams
+
+18. **Belonging is not permission.** Membership of an organisation
+    justifies no access. A named task does.
