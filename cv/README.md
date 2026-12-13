@@ -1,7 +1,11 @@
 # CVs
 
 A persona says who a member is and what they can do. A CV says what they
-have done. Each member's CV is `<member>/index.qmd`, written in Markdown,
+have done. [Octavie](../octavie/README.md) looks after them, following
+[their method](../octavie/methods/cv.md), and each member, or Romain for an
+AI agent, approves their own.
+
+Each member's CV is `<member>/index.qmd`, written in Markdown,
 from which [Quarto](https://quarto.org) (1.11 or later) makes a web page
 and a PDF:
 
