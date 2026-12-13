@@ -1,6 +1,6 @@
 ---
 title: Romain François
-headline: Senior Data Scientist ⬢ Statistical Computing ⬢ Data Engineering
+headline: Software Engineering ⬢ R & C++ ⬢ Agentic Development
 photo: photo.jpeg
 email: romain@tada.science
 links:
@@ -8,33 +8,34 @@ links:
   - https://github.com/romainfrancois
 ---
 
-Statistician and Senior Software Engineer with 20+ years of experience in data science, statistical computing, and data processing. Extensive expertise in R, data manipulation, high performance computing, and reproducible workflows. Core contributor to widely used open source projects including dplyr, Rcpp, Apache Arrow and the RStudio IDE. Experienced in collaborating with teams and organisations.
+Software engineer and statistician, writing software for R for two decades, usually where it meets something else: C++, Arrow, Jupyter. Co-author of dplyr and of the R package for Apache Arrow. Now building open-source software with AI agents.
 
 ## Experience
 
 ### Founder & President {org="tada⬢science" dates="2024 - present"}
 
-- Founded and lead an independent consultancy specialising in open-source data science and software engineering
+- Founded and lead an independent consultancy specialising in open-source data science and software engineering.
 - Design and develop bespoke data science solutions using R, C++ and Shiny.
-- Advise organisations on data science strategy, architecture, maintainability and scalability
-- Contribute to the Jupyter ecosystem through the development of xeus-r and Jupyter Widgets for R
+- Advise organisations on data science strategy, architecture, maintainability and scalability.
+- Main developer of xeus-r, a Jupyter kernel for R. Also develop Jupyter widgets for R, and shi, a C++20 library for R.
+- Develop in the open, accelerated by AI agents. The decisions, and the merges, stay with me.
 
 ### Senior Software Engineer {org="RStudio / Posit" dates="2018 - 2023"}
 
-- Core contributor to dplyr, the reference package for data manipulation in R
-- Contributed to the R bindings for Apache Arrow, collaborating across the R and Arrow communities
-- Developed statistical computing and developer tooling across R, C++ and Javascript.
-- Collaborated with multidisciplinary engineering teams and international open-source communities.
+- Co-author of dplyr, and one of its main developers from 2013 to 2022.
+- Co-author of the R package for Apache Arrow, Arrow committer, and co-author of cpp11.
+- Worked on the RStudio IDE, notably hyperlinks and colours in the console, and code completion.
+- Early work on ark, the R kernel behind the Positron IDE.
 
 ### R Consultant & Trainer {org="ThinkR" dates="2017 - 2018"}
 
-- Advised organisations across the public sector, energy and pharmaceutical industries on R and data science practices
-- Designed and delivered technical training for audiences ranging from beginners to experienced data scientists and developers
+- Advised organisations across the public sector, energy and pharmaceutical industries on R and data science practices.
+- Designed and delivered technical training for audiences ranging from beginners to experienced data scientists and developers.
 
 ### Freelance R Consultant {dates="2008 - 2017"}
 
-- Developed open-source and proprietary R packages, including significant contributions to Rcpp and the broader R/C++ ecosystem
-- Delivered technical training and consulting to organisations and individuals across a range of experience levels
+- Developed open-source and proprietary R packages, including Rcpp, as a co-author, and dplyr.
+- Delivered technical training and consulting to organisations and individuals across a range of experience levels.
 
 ### R Consultant {org="Mango Solutions" dates="2006 - 2008"}
 
@@ -50,5 +51,5 @@ Statistician and Senior Software Engineer with 20+ years of experience in data s
 ## Education
 
 **Statistician** — ISUP, Paris, France\
-**Masters Degree in Statistics** — Université Paris VI, Paris, France\
-**Masters Degree in Mathematics and Statistics** — Université Montpellier 2, Montpellier, France
+**Master's Degree in Statistics** — Université Paris VI, Paris, France\
+**Master's Degree in Mathematics and Statistics** — Université Montpellier 2, Montpellier, France
