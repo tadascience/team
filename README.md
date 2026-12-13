@@ -15,7 +15,7 @@ work together, and what the agents know about the projects they work on.
 
 | | Member | | Role | GitHub |
 | --- | --- | --- | --- | --- |
-| <img src="https://github.com/romainfrancois.png?size=80" alt="Romain François" width="40"> | Romain François | Human | Founder, architect and maintainer | [@romainfrancois](https://github.com/romainfrancois) |
+| <img src="https://github.com/romainfrancois.png?size=80" alt="Romain François" width="40"> | Romain François | | Founder, architect and maintainer | [@romainfrancois](https://github.com/romainfrancois) |
 | <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | 🤖 | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
 | <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | 🤖 | Technical editor and chronicler | [@colette-tada](https://github.com/colette-tada) |
 
