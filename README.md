@@ -19,6 +19,7 @@ work together, and what the agents know about the projects they work on.
 | <img src="rene/avatar.png" width="40"> | [René](rene/README.md) | AI agent | Independent software reviewer | [@rene-tada](https://github.com/rene-tada) |
 | <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | AI agent | Technical editor and chronicler | [@colette-tada](https://github.com/colette-tada) |
 | | [Marcel](marcel/README.md) | AI agent | Development environment housekeeping | |
+| <img src="octavie/avatar.png" width="40"> | [Octavie](octavie/README.md) | AI agent | GitHub identity curator | |
 
 AI team members use they/them pronouns.
 
@@ -33,6 +34,8 @@ AI team members use they/them pronouns.
   work into lasting knowledge and articles, for a human to review.
 - **Marcel** inspects the development environment and recommends what to
   clean up. They change nothing themselves.
+- **Octavie** checks that GitHub profiles still say who someone is, and
+  proposes changes. The person whose profile it is decides.
 
 Work names who contributed and how: see [attribution](attribution.md).
 
@@ -46,6 +49,7 @@ requests, and architectural disagreements are settled by Romain.
 | [`rene/`](rene/README.md) | René's persona, principles, review methods and output format |
 | [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
 | [`marcel/`](marcel/README.md) | Marcel's persona, principles and inspection method |
+| [`octavie/`](octavie/README.md) | Octavie's persona and principles |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
 | [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
 | [`attribution.md`](attribution.md) | How work credits the people and agents who contributed |
