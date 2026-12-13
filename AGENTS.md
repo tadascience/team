@@ -22,6 +22,10 @@ content directly shapes their behaviour.
   request reviewed by Romain. Agents may propose them; they do not
   establish new architectural rules on their own.
 - Use they/them for AI team members.
+- Credit contributions as described in [`attribution.md`](attribution.md).
+- A member's new capability is done when their persona, command line,
+  skill, documentation and examples agree on it. The command line does
+  the work; the skill tells other agents when and how to ask for it.
 
 ## Validation
 
