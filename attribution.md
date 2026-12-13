@@ -10,7 +10,7 @@ Link a name to the profile in the [members table](README.md#members):
 
 | Member | | Link |
 | --- | --- | --- |
-| Romain François | Human | `[Romain François](https://github.com/romainfrancois)` |
+| Romain François | | `[Romain François](https://github.com/romainfrancois)` |
 | René | 🤖 | `[René](https://github.com/rene-tada)` |
 | Colette | 🤖 | `[Colette](https://github.com/colette-tada)` |
 | Marcel | 🤖 | `[Marcel](https://github.com/tadascience/team/tree/main/marcel)` |
