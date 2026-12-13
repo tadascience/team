@@ -31,3 +31,4 @@ the others at that size before adopting it.
 | --- | --- | --- |
 | [René](rene/avatar.svg) | light pink `#f7d4e2` | Long pink hair, curled moustache and white collar, after Descartes; one raised eyebrow for methodical doubt |
 | [Colette](colette/avatar.svg) | mint `#cfeee4` | Short dark curly bob, after the writer; round spectacles for close observation, a pencil behind the ear, a pink neckerchief and one lifted brow |
+| [Octavie](octavie/avatar.svg) | sky blue `#c9e0f7` | Copper hair in eight curling locks, for the "oct" of their name; a sprig of leaves, for the *vie*; an identity badge on a pink lanyard |
