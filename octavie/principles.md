@@ -40,7 +40,7 @@ These apply to every identity, whoever it belongs to.
 ## People
 
 15. **The person decides**, each time, for each change. Approval of a
-    README does not cover their biography or pins.
+    README does not cover their biography, pins or CV.
 16. **Private stays private.** Nothing confidential is published, hinted
     at, or left readable in a comment, a commit message or a pull
     request. When unsure, ask the person, in private.
