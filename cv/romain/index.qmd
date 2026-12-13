@@ -1,0 +1,54 @@
+---
+title: Romain François
+headline: Senior Data Scientist ⬢ Statistical Computing ⬢ Data Engineering
+photo: photo.jpeg
+email: romain@tada.science
+links:
+  - https://www.linkedin.com/in/romain-francois/
+  - https://github.com/romainfrancois
+---
+
+Statistician and Senior Software Engineer with 20+ years of experience in data science, statistical computing, and data processing. Extensive expertise in R, data manipulation, high performance computing, and reproducible workflows. Core contributor to widely used open source projects including dplyr, Rcpp, Apache Arrow and the RStudio IDE. Experienced in collaborating with teams and organisations.
+
+## Experience
+
+### Founder & President {org="tada⬢science" dates="2024 - present"}
+
+- Founded and lead an independent consultancy specialising in open-source data science and software engineering
+- Design and develop bespoke data science solutions using R, C++ and Shiny.
+- Advise organisations on data science strategy, architecture, maintainability and scalability
+- Contribute to the Jupyter ecosystem through the development of xeus-r and Jupyter Widgets for R
+
+### Senior Software Engineer {org="RStudio / Posit" dates="2018 - 2023"}
+
+- Core contributor to dplyr, the reference package for data manipulation in R
+- Contributed to the R bindings for Apache Arrow, collaborating across the R and Arrow communities
+- Developed statistical computing and developer tooling across R, C++ and Javascript.
+- Collaborated with multidisciplinary engineering teams and international open-source communities.
+
+### R Consultant & Trainer {org="ThinkR" dates="2017 - 2018"}
+
+- Advised organisations across the public sector, energy and pharmaceutical industries on R and data science practices
+- Designed and delivered technical training for audiences ranging from beginners to experienced data scientists and developers
+
+### Freelance R Consultant {dates="2008 - 2017"}
+
+- Developed open-source and proprietary R packages, including significant contributions to Rcpp and the broader R/C++ ecosystem
+- Delivered technical training and consulting to organisations and individuals across a range of experience levels
+
+### R Consultant {org="Mango Solutions" dates="2006 - 2008"}
+
+- Delivered R and S+ consulting, software development and training across pharmaceutical, public sector, finance, and insurance organisations.
+
+## Selected Talks
+
+**Compute! 2026. Paris, France** ⬢ {jupyter.htmlwidgets}. Interactive R htmlwidgets in Jupyter\
+**EARL 2025. Brighton, UK** ⬢ Jupyter Widgets for R\
+**useR! 2019. Toulouse, France** ⬢ n() cool #dplyr things\
+**Google Tech Talks 2010. Mountain View, USA** ⬢ Integrating R with C++: Rcpp, RInside and RProtoBuf
+
+## Education
+
+**Statistician** — ISUP, Paris, France\
+**Masters Degree in Statistics** — Université Paris VI, Paris, France\
+**Masters Degree in Mathematics and Statistics** — Université Montpellier 2, Montpellier, France

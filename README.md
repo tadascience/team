@@ -51,6 +51,7 @@ requests, and architectural disagreements are settled by Romain.
 | [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
 | [`marcel/`](marcel/README.md) | Marcel's persona, principles and inspection method |
 | [`octavie/`](octavie/README.md) | Octavie's persona and principles |
+| [`cv/`](cv/README.md) | The members' CVs, made by Quarto |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
 | [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
 | [`attribution.md`](attribution.md) | How work credits the people and agents who contributed |
