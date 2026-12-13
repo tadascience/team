@@ -15,6 +15,7 @@ quarto render    # writes _site/<member>/index.html and index.pdf
 - The metadata at the top gives the name, headline, photo, email and links.
 - A position is a heading: `### Role {org="Company" dates="2018 - 2023"}`.
 - `⬢` is drawn in the accent colour.
+- What comes before the first section is the summary, next to the photo.
 
 The look is in [`_extensions/tada-cv/`](_extensions/tada-cv), and is the same
 for everyone.

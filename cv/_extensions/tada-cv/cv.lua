@@ -96,6 +96,11 @@ function Pandoc(doc)
   doc.blocks = doc.blocks:walk({ Str = str })
   local name = pandoc.utils.stringify(doc.meta.title)
   local photo = pandoc.utils.stringify(doc.meta.photo)
+  -- What comes before the first section is the summary, next to the photo.
+  local summary, rest = pandoc.Blocks({}), pandoc.Blocks({})
+  for _, block in ipairs(doc.blocks) do
+    if block.t == "Header" or #rest > 0 then rest:insert(block) else summary:insert(block) end
+  end
   local out = pandoc.Blocks({})
   if typst then
     out:insert(pandoc.RawBlock("typst", '#cv-header("' .. name .. '", "' .. photo .. '")['))
@@ -103,18 +108,23 @@ function Pandoc(doc)
       local content = div.content[1].content
       out:insert(pandoc.Plain(call(div.classes[1], content)))
     end
+    out:insert(pandoc.RawBlock("typst", "#v(0.8em)"))
+    out:extend(summary)
     out:insert(pandoc.RawBlock("typst", "]"))
   elseif html then
     local text = pandoc.Blocks({ pandoc.Header(1, name) })
     text:extend(top)
     text:insert(pandoc.Div({ pandoc.Plain({ pandoc.Link("PDF", "index.pdf") }) }, pandoc.Attr("", { "cv-link" })))
+    text:extend(summary)
     local alt = "Portrait of " .. name
     out:insert(pandoc.Div({
-      pandoc.Plain({ pandoc.Image(alt, photo, "", pandoc.Attr("", { "cv-photo" })) }),
       pandoc.Div(text, pandoc.Attr("", { "cv-identity" })),
+      pandoc.Div({
+        pandoc.Plain({ pandoc.Image(alt, photo, "", pandoc.Attr("", { "cv-photo" })) }),
+      }, pandoc.Attr("", { "cv-comb" })),
     }, pandoc.Attr("", { "cv-header" })))
   end
-  out:extend(doc.blocks)
+  out:extend(rest)
   doc.blocks = out
   return doc
 end
