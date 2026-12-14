@@ -14,28 +14,29 @@ Software engineer and statistician, writing software for R for two decades, usua
 
 ### Founder & President {org="tada⬢science" dates="2024 - present"}
 
-- Founded and lead an independent consultancy specialising in open-source data science and software engineering.
+- Main developer of [xeus-r](https://github.com/jupyter-xeus/xeus-r), a Jupyter kernel for R.
+- Develop [shi](https://github.com/tadascience/shi), a C++20 library for R interoperability, and Jupyter widgets for R.
+- Develop in the open, accelerated by AI agents. The decisions, and the merges, stay with me.
+- Founded and lead an independent consultancy in data science and software engineering.
 - Design and develop bespoke data science solutions using R, C++ and Shiny.
 - Advise organisations on data science strategy, architecture, maintainability and scalability.
-- Main developer of xeus-r, a Jupyter kernel for R. Also develop Jupyter widgets for R, and shi, a C++20 library for R.
-- Develop in the open, accelerated by AI agents. The decisions, and the merges, stay with me.
 
 ### Senior Software Engineer {org="RStudio / Posit" dates="2018 - 2023"}
 
-- Co-author of dplyr, and one of its main developers from 2013 to 2022.
-- Co-author of the R package for Apache Arrow, Arrow committer, and co-author of cpp11.
-- Worked on the RStudio IDE, notably hyperlinks and colours in the console, and code completion.
-- Early work on ark, the R kernel behind the Positron IDE.
+- Co-author of [dplyr](https://dplyr.tidyverse.org), and one of its main developers from 2013 to 2022.
+- Co-author of the [R package for Apache Arrow](https://arrow.apache.org/docs/r/), Arrow committer, and co-author of [cpp11](https://cpp11.r-lib.org).
+- Worked on the [RStudio IDE](https://github.com/rstudio/rstudio), notably hyperlinks and colours in the console, and code completion.
+- Early work on [ark](https://github.com/posit-dev/ark), the R kernel behind the Positron IDE.
 
 ### R Consultant & Trainer {org="ThinkR" dates="2017 - 2018"}
 
-- Advised organisations across the public sector, energy and pharmaceutical industries on R and data science practices.
-- Designed and delivered technical training for audiences ranging from beginners to experienced data scientists and developers.
+- Advised public sector, energy and pharmaceutical organisations on R and data science.
+- Designed and delivered technical training, for beginners and experienced developers alike.
 
 ### Freelance R Consultant {dates="2008 - 2017"}
 
-- Developed open-source and proprietary R packages, including Rcpp, as a co-author, and dplyr.
-- Delivered technical training and consulting to organisations and individuals across a range of experience levels.
+- Developed open-source and proprietary R packages, including [Rcpp](https://www.rcpp.org), as a co-author, and dplyr.
+- Delivered training and consulting to organisations and individuals.
 
 ### R Consultant {org="Mango Solutions" dates="2006 - 2008"}
 
@@ -43,10 +44,10 @@ Software engineer and statistician, writing software for R for two decades, usua
 
 ## Selected Talks
 
-**Compute! 2026. Paris, France** ⬢ {jupyter.htmlwidgets}. Interactive R htmlwidgets in Jupyter\
+**Compute! 2026. Paris, France** ⬢ [{jupyter.htmlwidgets}. Interactive R htmlwidgets in Jupyter](https://pretalx.com/compute-paris-2026/talk/DADPJC/)\
 **EARL 2025. Brighton, UK** ⬢ Jupyter Widgets for R\
-**useR! 2019. Toulouse, France** ⬢ n() cool #dplyr things\
-**Google Tech Talks 2010. Mountain View, USA** ⬢ Integrating R with C++: Rcpp, RInside and RProtoBuf
+**useR! 2019. Toulouse, France** ⬢ [n() cool #dplyr things](https://speakerdeck.com/romainfrancois/n-cool-number-dplyr-things)\
+**Google Tech Talks 2010. Mountain View, USA** ⬢ [Integrating R with C++: Rcpp, RInside and RProtoBuf](https://opensource.googleblog.com/2010/10/integrating-r-with-c-rcpp-rinside-and.html)
 
 ## Education
 
