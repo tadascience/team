@@ -31,7 +31,7 @@ Link a name to the profile in the [members table](README.md#members):
 | Changed someone else's text | Edited by |
 | Reviewed independently | Reviewed by |
 | Inspected a development environment | Environment inspected by |
-| Reviewed a GitHub identity, or proposed changes to it | Profile reviewed by |
+| Reviewed a GitHub identity or a CV, or proposed changes to it | Profile reviewed by |
 
 For example, "Written by [Romain François](https://github.com/romainfrancois),
 drafted with [Colette](https://github.com/colette-tada)" is Romain's

@@ -13,7 +13,9 @@ content directly shapes their behaviour.
   what connects projects, or a decision stated by a maintainer that is
   not yet written elsewhere, with its source and date.
 - A member's files live in their own directory (`rene/`). Shared
-  knowledge lives in `knowledge/`. Do not add abstractions for members
+  knowledge lives in `knowledge/`. CVs are the exception: they live in
+  `cv/<member>/`, because tools load a member's whole directory as
+  their persona. Do not add abstractions for members
   that do not exist yet.
 - The commit of this repository used for a review identifies the
   persona and methodology revision. Keep changes focused so that

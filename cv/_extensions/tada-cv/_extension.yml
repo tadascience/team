@@ -1,0 +1,21 @@
+title: tada.science CV
+author: tada.science
+version: 0.1.0
+quarto-required: ">=1.11.0"
+contributes:
+  formats:
+    common:
+      filters:
+        - cv.lua
+    html:
+      theme: cosmo
+      css: cv.css
+      toc: false
+      title-block-style: none
+      page-layout: article
+      format-links: false
+    typst:
+      papersize: a4
+      template-partials:
+        - typst-template.typ
+        - typst-show.typ

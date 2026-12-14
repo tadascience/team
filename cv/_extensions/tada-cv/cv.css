@@ -1,0 +1,20 @@
+:root {
+  /* Darker than the PDF's blue, to be readable on a screen at small sizes. */
+  --cv-accent: #0077c8;
+  --cv-grey: #595959;
+}
+#title-block-header { display: none; }
+.cv-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; margin: 1rem 0 2rem; }
+.cv-photo { width: 10rem; max-width: 30vw; }
+.cv-identity { text-align: right; overflow-wrap: anywhere; }
+.cv-identity h1 { color: var(--cv-accent); font-weight: 700; margin-top: 0; }
+.cv-headline { font-weight: 700; }
+.cv-link a { color: var(--cv-grey); }
+main h2 { color: var(--cv-accent); border-bottom: 0; font-weight: 700; }
+main h3 { font-size: 1.05rem; font-weight: 700; }
+.cv-hex, .cv-tada { color: var(--cv-accent); }
+.cv-muted { color: var(--cv-grey); }
+@media (max-width: 40rem) {
+  .cv-header { flex-direction: column; gap: 1rem; }
+  .cv-identity { text-align: left; }
+}
