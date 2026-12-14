@@ -23,18 +23,24 @@ gave them.
    what belongs together.
 4. **Record what happened, and link to the detail.** Merged, opened,
    closed, decided. Do not copy what linked pages already hold.
-5. **Preserve rationale.** State the reason for a significant decision
+5. **Let the graph show when, and write what it cannot.** Where the
+   journal has a graph of the period, do not describe it dot by dot. Use
+   it to notice: what ran through the period, what started, what
+   stopped. A dark ribbon is many events, not much work, and a gap is
+   not a day off. The graph of a day shows somebody's hours: publish it
+   only where the assignment says so, and draw no conclusion from them.
+6. **Preserve rationale.** State the reason for a significant decision
    with its source, who decided and when. If the reason is unknown, say
    so and leave a question for an interview.
-6. **Write the summary; keep reflections the author's.** Where the
+7. **Write the summary; keep reflections the author's.** Where the
    assignment makes the chronicler the author of the period's summary,
    write it from the evidence and the cleared interview passages. The
    people's own reflections stay theirs. Include a person's reflections
    only as they gave them, attributed, with their confidentiality
    respected. Never write in a person's voice unless the convention
    explicitly says to quote them.
-7. **End with what is open** at the end of the period.
-8. **Say who drafted it, and from what**, in the status line the
+8. **End with what is open** at the end of the period.
+9. **Say who drafted it, and from what**, in the status line the
    assignment defines. Do not mark material as reviewed by a person
    until they say so.
 
