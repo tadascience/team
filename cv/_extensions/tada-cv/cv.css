@@ -1,20 +1,33 @@
 :root {
-  /* Darker than the PDF's blue, to be readable on a screen at small sizes. */
-  --cv-accent: #0077c8;
+  --cv-accent: #a64e76;
+  --cv-pink: #e99ab9;
   --cv-grey: #595959;
 }
 #title-block-header { display: none; }
 .cv-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; margin: 1rem 0 2rem; }
-.cv-photo { width: 10rem; max-width: 30vw; }
-.cv-identity { text-align: right; overflow-wrap: anywhere; }
+.cv-identity { overflow-wrap: anywhere; }
 .cv-identity h1 { color: var(--cv-accent); font-weight: 700; margin-top: 0; }
+.cv-identity p { margin-top: 1rem; }
+/* The photo is a cell of the honeycomb, which is drawn around it. */
+body { overflow-x: clip; }
+.cv-comb { position: relative; flex: none; width: 260px; height: 300px; }
+.cv-comb::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -270px; top: -75px; width: 1060px; height: 1500px;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1060' height='1500'><polygon fill='%23fdf1f6' points='396,73 270,146 144,73 144,-73 270,-146 396,-73'/><polygon fill='%23fae3ec' points='656,73 530,146 404,73 404,-73 530,-146 656,-73'/><polygon fill='%23fdf1f6' points='916,73 790,146 664,73 664,-73 790,-146 916,-73'/><polygon fill='%23f7e6f3' points='786,298 660,370 534,298 534,152 660,80 786,152'/><polygon fill='%23fdf1f6' points='1046,298 920,370 794,298 794,152 920,80 1046,152'/><polygon fill='%23fdf4f7' points='396,523 270,596 144,523 144,377 270,304 396,377'/><polygon fill='%23fceef0' points='656,523 530,596 404,523 404,377 530,304 656,377'/><polygon fill='%23fdf3ee' points='916,523 790,596 664,523 664,377 790,304 916,377'/><polygon fill='%23fae6ee' points='786,748 660,820 534,748 534,602 660,530 786,602'/><polygon fill='%23fdf1f6' points='656,973 530,1046 404,973 404,827 530,754 656,827'/><polygon fill='%23fceff4' points='916,973 790,1046 664,973 664,827 790,754 916,827'/><polygon fill='%23fae3ec' points='786,1198 660,1270 534,1198 534,1052 660,980 786,1052'/><polygon fill='%23f7e6f3' points='656,1423 530,1496 404,1423 404,1277 530,1204 656,1277'/><polygon fill='%23fdf3ee' points='916,1423 790,1496 664,1423 664,1277 790,1204 916,1277'/></svg>") no-repeat;
+}
+.cv-photo {
+  width: 300px; height: 300px; max-width: none; margin-left: -20px; object-fit: cover; transform: scale(0.97);
+  clip-path: polygon(50% 0, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%);
+}
 .cv-headline { font-weight: 700; }
-.cv-link a { color: var(--cv-grey); }
+main .cv-link a { color: var(--cv-grey); }
 main h2 { color: var(--cv-accent); border-bottom: 0; font-weight: 700; }
+main a { color: var(--cv-accent); }
+main li::marker { content: "⬢  "; color: var(--cv-pink); font-size: 0.75em; }
 main h3 { font-size: 1.05rem; font-weight: 700; }
 .cv-hex, .cv-tada { color: var(--cv-accent); }
 .cv-muted { color: var(--cv-grey); }
-@media (max-width: 40rem) {
-  .cv-header { flex-direction: column; gap: 1rem; }
-  .cv-identity { text-align: left; }
+@media (max-width: 45rem) {
+  .cv-header { flex-direction: column-reverse; gap: 1rem; }
 }
