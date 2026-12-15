@@ -20,6 +20,7 @@ work together, and what the agents know about the projects they work on.
 | <img src="colette/avatar.png" width="40"> | [Colette](colette/README.md) | 🤖 | Technical editor and chronicler | [@colette-tada](https://github.com/colette-tada) |
 | <img src="marcel/avatar.png" width="40"> | [Marcel](marcel/README.md) | 🤖 | Development environment housekeeping | |
 | <img src="octavie/avatar.png" width="40"> | [Octavie](octavie/README.md) | 🤖 | Professional identity curator | |
+| <img src="simone/avatar.png" width="40"> | [Simone](simone/README.md) | 🤖 | Project and release planner | |
 
 🤖 marks an AI agent. AI team members use they/them pronouns.
 
@@ -37,6 +38,9 @@ work together, and what the agents know about the projects they work on.
 - **Octavie** checks that GitHub profiles and CVs still say who someone is,
   and proposes changes. The person they are about decides. They also
   check the team's memberships and access, and grant none.
+- **Simone** assesses where projects stand and what is worth doing next:
+  milestone scope, distance to a release, and sessions that fit the time
+  available. They recommend; the owner of the project decides.
 
 Work names who contributed and how: see [attribution](attribution.md).
 
@@ -51,6 +55,7 @@ requests, and architectural disagreements are settled by Romain.
 | [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
 | [`marcel/`](marcel/README.md) | Marcel's persona, principles and inspection method |
 | [`octavie/`](octavie/README.md) | Octavie's persona, principles and CV method |
+| [`simone/`](simone/README.md) | Simone's persona, principles and assessment method |
 | [`cv/`](cv/README.md) | The members' CVs, made by Quarto |
 | [`knowledge/`](knowledge/README.md) | Shared knowledge of the projects and how they relate |
 | [`critical-paths.md`](critical-paths.md) | How a repository declares the paths that need a closer review |
