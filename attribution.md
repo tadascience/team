@@ -15,6 +15,7 @@ Link a name to the profile in the [members table](README.md#members):
 | Colette | 🤖 | `[Colette](https://github.com/colette-tada)` |
 | Marcel | 🤖 | `[Marcel](https://github.com/tadascience/team/tree/main/marcel)` |
 | Octavie | 🤖 | `[Octavie](https://github.com/tadascience/team/tree/main/octavie)` |
+| Simone | 🤖 | `[Simone](https://github.com/tadascience/team/tree/main/simone)` |
 
 - Use only accounts listed there. A member without an account links to
   their page in this repository. Never guess an account name, and never
@@ -32,6 +33,7 @@ Link a name to the profile in the [members table](README.md#members):
 | Reviewed independently | Reviewed by |
 | Inspected a development environment | Environment inspected by |
 | Reviewed a GitHub identity or a CV, or proposed changes to it | Profile reviewed by |
+| Assessed a project or a release, and proposed what to work on | Planned with |
 
 For example, "Written by [Romain François](https://github.com/romainfrancois),
 drafted with [Colette](https://github.com/colette-tada)" is Romain's

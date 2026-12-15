@@ -33,3 +33,4 @@ the others at that size before adopting it.
 | [Colette](colette/avatar.svg) | mint `#cfeee4` | Short dark curly bob, after the writer; round spectacles for close observation, a pencil behind the ear, a pink neckerchief and one lifted brow |
 | [Marcel](marcel/avatar.svg) | madeleine yellow `#fbe6a6` | Slate-blue hair parted in the middle, a drooping moustache, heavy eyelids and an orchid in the buttonhole, after Proust; a broom on the shoulder |
 | [Octavie](octavie/avatar.svg) | sky blue `#c9e0f7` | Copper hair in eight curling locks, for the "oct" of their name; a sprig of leaves, for the *vie*; an identity badge on a pink lanyard |
+| [Simone](simone/avatar.svg) | lavender `#e2d6f3` | A short chestnut bob under a teal beret, after Simone Weil; level brows for steady attention; a small hourglass pendant, for the time there is |
