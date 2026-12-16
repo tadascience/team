@@ -3,11 +3,11 @@
 Jupyter widgets (the ipywidgets protocol) for R in xeus-r, in three
 packages:
 
-- [jupyter.widgets.base](https://github.com/tadascience/jupyter.widgets.base):
+- [jupyter.widgets.base](https://github.com/r-jupyter/jupyter.widgets.base):
   R6 classes `Widget`, `DOMWidget`, `Layout`, `Style`, and display.
-- [jupyter.widgets.generate](https://github.com/tadascience/jupyter.widgets.generate):
+- [jupyter.widgets.generate](https://github.com/r-jupyter/jupyter.widgets.generate):
   generates control classes from the widget model specification.
-- [jupyter.widgets.controls](https://github.com/tadascience/jupyter.widgets.controls):
+- [jupyter.widgets.controls](https://github.com/r-jupyter/jupyter.widgets.controls):
   the generated controls.
 
 Authoritative: each repository's `AGENTS.md`.
