@@ -21,14 +21,24 @@ jupyter.widgets    jupyter.htmlwidgets    │  same headers
 | Project | Repository | Page |
 | --- | --- | --- |
 | xeus-r | [jupyter-xeus/xeus-r](https://github.com/jupyter-xeus/xeus-r) | [xeus-r](projects/xeus-r.md) |
-| hera | [tadascience/hera](https://github.com/tadascience/hera) | [hera](projects/hera.md) |
+| hera | [r-jupyter/hera](https://github.com/r-jupyter/hera) | [hera](projects/hera.md) |
 | shi | [tadascience/shi](https://github.com/tadascience/shi) | [shi](projects/shi.md) |
 | tada.shi | [tadascience/tada.shi](https://github.com/tadascience/tada.shi) | [tada.shi](projects/tada.shi.md) |
-| jupyter.widgets | [base](https://github.com/tadascience/jupyter.widgets.base), [controls](https://github.com/tadascience/jupyter.widgets.controls), [generate](https://github.com/tadascience/jupyter.widgets.generate) | [jupyter.widgets](projects/jupyter.widgets.md) |
-| jupyter.htmlwidgets | [tadascience/xeus-r-htmlwidget](https://github.com/tadascience/xeus-r-htmlwidget) | [jupyter.htmlwidgets](projects/jupyter.htmlwidgets.md) |
+| jupyter.widgets | [base](https://github.com/r-jupyter/jupyter.widgets.base), [controls](https://github.com/r-jupyter/jupyter.widgets.controls), [generate](https://github.com/r-jupyter/jupyter.widgets.generate) | [jupyter.widgets](projects/jupyter.widgets.md) |
+| jupyter.htmlwidgets | [r-jupyter/jupyter.htmlwidgets](https://github.com/r-jupyter/jupyter.htmlwidgets) (R package), [r-jupyter/jupyterlab-r-htmlwidget](https://github.com/r-jupyter/jupyterlab-r-htmlwidget) (JupyterLab extension) | [jupyter.htmlwidgets](projects/jupyter.htmlwidgets.md) |
+| jupyterlab-r-errors | [r-jupyter/jupyterlab-r-errors](https://github.com/r-jupyter/jupyterlab-r-errors) | none yet |
+| jupyterlab-r-progress | [r-jupyter/jupyterlab-r-progress](https://github.com/r-jupyter/jupyterlab-r-progress) (design stage) | none yet |
+| roadmap | [r-jupyter/roadmap](https://github.com/r-jupyter/roadmap) | its [README](https://github.com/r-jupyter/roadmap#readme) and [ARCHITECTURE.md](https://github.com/r-jupyter/roadmap/blob/main/ARCHITECTURE.md) |
 | xeus | [jupyter-xeus/xeus](https://github.com/jupyter-xeus/xeus) | upstream, see xeus-r |
 
 ## Relationships
+
+- **The roadmap.** [r-jupyter/roadmap](https://github.com/r-jupyter/roadmap)
+  is the entry point for new extensions, capabilities extensions need
+  from the kernel, ideas that span several projects, and bugs whose
+  owner is unclear. Its README says how a proposal hands off to the
+  project trackers; its ARCHITECTURE.md says what xeus-r, hera and
+  extensions are each responsible for.
 
 - **xeus-r → hera.** hera is becoming an extension-facing R package,
   separate from the kernel's own R code, and released independently
@@ -79,6 +89,7 @@ jupyter.widgets    jupyter.htmlwidgets    │  same headers
 | shi requirements live in shi's issues, one per design area. | shi `AGENTS.md` |
 | xeus-r supports native and WebAssembly kernels; changes preserve both. | xeus-r `AGENTS.md` |
 | hera is an extension-facing package: no side effects on load, graceful outside a kernel. | hera README, xeus-r#314 |
+| Modularity: a thin kernel with capabilities, hera as the extension API, features as independent extensions with their own maintainers and releases. Kernel capabilities are added for a concrete extension's need. | Romain, 2026-12-16; [roadmap ARCHITECTURE.md](https://github.com/r-jupyter/roadmap/blob/main/ARCHITECTURE.md) |
 
 ## What a cross-project review looks for
 

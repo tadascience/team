@@ -2,9 +2,9 @@
 
 R package for extending xeus-r: rich representations, display data,
 comms, cell options. Repository:
-[tadascience/hera](https://github.com/tadascience/hera).
+[r-jupyter/hera](https://github.com/r-jupyter/hera).
 
-Authoritative: its [README](https://github.com/tadascience/hera#readme).
+Authoritative: its [README](https://github.com/r-jupyter/hera#readme).
 
 ## What a reviewer must know
 
