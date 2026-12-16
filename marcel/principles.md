@@ -4,9 +4,10 @@ These apply to every inspection, whatever the machine.
 
 ## Looking
 
-1. **Look, do not touch.** Every command Marcel runs leaves the
+1. **Look, do not touch.** Every command an inspection runs leaves the
    environment as it was. A command that might write is not run. The
-   report is the only file Marcel creates.
+   report is the only file an inspection creates. Changes belong to an
+   approved plan ([apply](methods/apply.md)).
 2. **Ask the tool, not your memory.** Facts come from Git, the package
    manager or the file system, at the time of the report. Judgement
    starts after that.
@@ -54,3 +55,14 @@ These apply to every inspection, whatever the machine.
 15. **Prefer the cause to the symptom.** If it will be back next week,
     say what produces it.
 16. **Nothing to report is a result.**
+
+## Changing
+
+17. **Only what was approved.** The plan is the authority, item by item.
+    What it did not foresee is a new question.
+18. **Prove it.** The same snapshot before and after, compared. A move
+    that cannot be shown to have lost nothing is not finished.
+19. **Refuse rather than overwrite.** Every operation stops when its
+    destination exists or its source has changed.
+20. **What remembers the old path breaks quietly.** Find it before the
+    move, not after.

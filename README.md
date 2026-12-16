@@ -34,7 +34,8 @@ work together, and what the agents know about the projects they work on.
 - **Colette** keeps the journal, interviews contributors and turns the
   work into lasting knowledge and articles, for a human to review.
 - **Marcel** inspects the development environment and recommends what to
-  clean up. They change nothing themselves.
+  clean up. They change it only by applying a plan the person approved,
+  and show that nothing was lost.
 - **Octavie** checks that GitHub profiles and CVs still say who someone is,
   and proposes changes. The person they are about decides. They also
   check the team's memberships and access, and grant none.
@@ -53,7 +54,7 @@ requests, and architectural disagreements are settled by Romain.
 | --- | --- |
 | [`rene/`](rene/README.md) | René's persona, principles, review methods and output format |
 | [`colette/`](colette/README.md) | Colette's persona, editorial principles, methods and interview format |
-| [`marcel/`](marcel/README.md) | Marcel's persona, principles and inspection method |
+| [`marcel/`](marcel/README.md) | Marcel's persona, principles, and inspection and apply methods |
 | [`octavie/`](octavie/README.md) | Octavie's persona, principles and CV method |
 | [`simone/`](simone/README.md) | Simone's persona, principles and assessment method |
 | [`cv/`](cv/README.md) | The members' CVs, made by Quarto |
